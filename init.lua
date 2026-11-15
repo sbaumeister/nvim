@@ -317,6 +317,9 @@ do
       end
     end,
   })
+
+  -- :PackUpdate, :PackStatus, :PackClean and <leader>p keymaps
+  require 'custom.pack'
 end
 
 --- Because most plugins are hosted on GitHub, you can use the helper
@@ -412,6 +415,7 @@ do
     spec = {
       { '<leader>s', group = '[S]earch', mode = { 'n', 'v' } },
       { '<leader>t', group = '[T]oggle' },
+      { '<leader>p', group = '[P]lugins' },
       { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } }, -- Enable gitsigns recommended keymaps first
       { 'gr', group = 'LSP Actions', mode = { 'n' } },
     },
